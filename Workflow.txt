@@ -1,0 +1,35 @@
+IT Monitoring Workflow
+1. Buat jadwal / aktivitas monitoring
+   
+   Petugas memilih gedung, ruangan, dan jenis perangkat yang akan diperiksa.
+2. Lakukan pemeriksaan
+   
+   Petugas mengecek kondisi fisik, performa, konektivitas, dan komponen lain sesuai checklist.
+3. Input hasil pemeriksaan
+   
+   Status: Normal, Perlu Perhatian, atau Bermasalah.
+4. Jika ditemukan masalah
+   
+   Petugas dapat membuat laporan gangguan atau meneruskan temuan menjadi tiket.
+5. Simpan riwayat monitoring
+   
+   Hasil pemeriksaan tetap tersimpan meskipun masalah sudah ditangani.
+6. Dashboard dan laporan
+   
+   Mentor dapat melihat rekap kondisi perangkat, temuan, dan tren gangguan.
+
+----
+
+Contoh data hasil monitoring:
+Field		Contoh
+Tanggal		8 Desember 2026
+Lokasi		Gedung A, Ruang Administrasi
+Perangkat	PC-ADM-01
+Kategori	Komputer
+Pemeriksaan	Performa perangkat
+Hasil		Perlu perhatian
+Catatan		Perangkat mengalami kelambatan
+Petugas		Teknisi IT
+Tindak lanjut	Membuat tiket
+
+Saran penting: pisahkan status hasil pemeriksaan dan status penanganan.
